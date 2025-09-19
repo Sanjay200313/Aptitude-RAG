@@ -1,0 +1,11 @@
+torch
+transformers
+pinecone-client
+datasets
+sentence-transformers
+fastapi
+uvicorn
+python-dotenv
+requests
+pandas
+tqdm

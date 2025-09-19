@@ -1,0 +1,642 @@
+[
+  {
+    "question": "There are two examination rooms A and B. If 10 students are sent from A to B, then the number of students in each room is the same. If 20 candidates are sent from B to A, then the number of students in A is double the number of students in B. The number of students in room A is:",
+    "ground_truth": "100"
+  },
+  {
+    "question": "The price of commodity X increases by 40 paise every year, while the price of commodity Y increases by 15 paise every year. If in 2001, the price of commodity X was Rs. 4.20 and that of Y was Rs. 6.30, in which year will commodity X cost 40 paise more than commodity Y?",
+    "ground_truth": "2011"
+  },
+  {
+    "question": "If a - b = 3 and a² + b² = 29, find the value of ab.",
+    "ground_truth": "10"
+  },
+  {
+    "question": "The salaries A, B, and C are in the ratio 2:3:5. If increments of 15%, 10%, and 20% are allowed in their salaries, then what will be the new ratio of their salaries?",
+    "ground_truth": "0.981944444"
+  },
+  {
+    "question": "A and B entered into a partnership with capitals in the ratio 4:5. After 3 months, A withdrew some capital and B withdrew some of his capital. The gain at the end of 10 months was Rs. 760. A's share in the profit is:",
+    "ground_truth": "Rs. 330"
+  },
+  {
+    "question": "What is R's share of profit in a joint venture? I. Q started business investing Rs. 80,000. II. R joined him after 3 months. III. P joined after 4 months with a capital of Rs. 1,20,000 and got Rs. 6000 as his share profit.",
+    "ground_truth": "Even with all I, II, and III, the answer cannot be arrived at"
+  },
+  {
+    "question": "A alone can do a piece of work in 6 days and B alone in 8 days. A and B undertook to do it for Rs. 3200. With the help of C, they completed the work in 3 days. How much is to be paid to C?",
+    "ground_truth": "Rs. 400"
+  },
+  {
+    "question": "A goods train runs at the speed of 72 kmph and crosses a 250 m long platform in 26 seconds. What is the length of the goods train?",
+    "ground_truth": "270 m"
+  },
+  {
+    "question": "If log10 2 = 0.3010, then log2 10 is equal to:",
+    "ground_truth": "1000"
+  },
+  {
+    "question": "An error of 2% in excess is made while measuring the side of a square. The percentage of error in the calculated area of the square is:",
+    "ground_truth": "4.04%"
+  },
+  {
+    "question": "In a shower, 5 cm of rain falls. The volume of water that falls on 1.5 hectares of ground is:",
+    "ground_truth": "750 cu. m"
+  },
+  {
+    "question": "What is the volume of a cube? I. The area of each face of the cube is 64 square metres. II. The length of one side of the cube is 8 metres.",
+    "ground_truth": "Either I or II alone sufficient to answer"
+  },
+  {
+    "question": "The reflex angle between the hands of a clock at 10:25 is:",
+    "ground_truth": "197.5º"
+  },
+  {
+    "question": "At what time between 4 and 5 o'clock will the hands of a watch point in opposite directions?",
+    "ground_truth": "54.6 min past 4"
+  },
+  {
+    "question": "A 12% stock yielding 10% is quoted at:",
+    "ground_truth": "Rs. 120"
+  },
+  {
+    "question": "In how many different ways can the letters of the word 'DETAIL' be arranged in such a way that the vowels occupy only the odd positions?",
+    "ground_truth": "36"
+  },
+  {
+    "question": "An observer 1.6 m tall is 203 m away from a tower. The angle of elevation from his eye to the top of the tower is 30º. The height of the tower is:",
+    "ground_truth": "21.6 m"
+  },
+  {
+    "question": "Find the odd one out: 1, 4, 9, 16, 23, 25, 36",
+    "ground_truth": "23"
+  },
+  {
+    "question": "Let N be the greatest number that will divide 1305, 4665, and 6905, leaving the same remainder in each case. The sum of the digits in N is:",
+    "ground_truth": "4"
+  },
+  {
+    "question": "The average weight of 8 persons increases by 2.5 kg when a new person comes in place of one of them weighing 65 kg. What might be the weight of the new person?",
+    "ground_truth": "85 kg"
+  },
+  {
+    "question": "The difference between a two-digit number and the number obtained by interchanging the digits is 36. What is the difference between the sum and the difference of the digits of the number if the ratio between the digits of the number is 1:2?",
+    "ground_truth": "8"
+  },
+  {
+    "question": "The sum of the present ages of a father and his son is 60 years. Six years ago, the father's age was five times the son's age. After 6 years, the son's age will be:",
+    "ground_truth": "20 years"
+  },
+  {
+    "question": "Three candidates contested an election and received 1136, 7636, and 11628 votes, respectively. What percentage of the total votes did the winning candidate get?",
+    "ground_truth": "57%"
+  },
+  {
+    "question": "In a certain store, the profit is 320% of the cost. If the cost increases by 25% but the selling price remains constant, approximately what percentage of the selling price is the profit?",
+    "ground_truth": "70%"
+  },
+  {
+    "question": "If the cost of x meters of wire is d rupees, then what is the cost of y meters of wire at the same rate?",
+    "ground_truth": "Rs. (yd/x)"
+  },
+  {
+    "question": "A flagstaff 17.5 m high casts a shadow of length 40.25 m. The height of a building, which casts a shadow of length 28.75 m under similar conditions, will be:",
+    "ground_truth": "12.5 m"
+  },
+  {
+    "question": "In how many days can 10 women finish a work? I. 10 men can complete the work in 6 days. II. 10 men and 10 women together can complete the work in 3 3/7 days. III. If 10 men work for 3 days and then 10 women replace them, the remaining work is completed in 4 days.",
+    "ground_truth": "Any two of the three"
+  },
+  {
+    "question": "8 men and 14 women are working together in a field. After 3 days, 5 men and 8 women leave. How many more days will be required to complete the work? I. 19 men and 12 women together can complete the work in 18 days. II. 16 men can complete two-thirds of the work in 16 days. III. In 1 day, the work done by three men is equal to the work done by four women.",
+    "ground_truth": "I, II, or III"
+  },
+  {
+    "question": "A towel, when bleached, was found to have lost 20% of its length and 10% of its breadth. The percentage decrease in area is:",
+    "ground_truth": "28%"
+  },
+  {
+    "question": "What is the capacity of a cylindrical tank? I. Radius of the base is half of its height which is 28 metres. II. Area of the base is 616 sq. metres and its height is 28 metres.",
+    "ground_truth": "Either I or II alone sufficient to answer"
+  },
+  {
+    "question": "In a 100 m race, A covers the distance in 36 seconds and B in 45 seconds. In this race, A beats B by:",
+    "ground_truth": "20 m"
+  },
+  {
+    "question": "A 6% stock yields 8%. The market value of the stock is:",
+    "ground_truth": "Rs. 75"
+  },
+  {
+    "question": "A box contains 2 white balls, 3 black balls, and 4 red balls. In how many ways can 3 balls be drawn from the box, if at least one black ball is to be included in the draw?",
+    "ground_truth": "64"
+  },
+  {
+    "question": "If Rs. 10 is allowed as true discount on a bill of Rs. 110 due at the end of a certain time, then the discount allowed on the same sum due at the end of double the time is:",
+    "ground_truth": "Rs. 18.33"
+  },
+  {
+    "question": "10, 14, 16, 18, 21, 24, 26 – find the odd one out.",
+    "ground_truth": "21"
+  },
+  {
+    "question": "835, 734, 642, 751, 853, 981, 532 – find the odd one out.",
+    "ground_truth": "751"
+  },
+  {
+    "question": "1, 2, 6, 15, 31, 56, 91 – find the wrong number in the sequence.",
+    "ground_truth": "91"
+  },
+  {
+    "question": "7, 26, 63, 124, 215, 342 – find the next number in the series.",
+    "ground_truth": "511"
+  },
+  {
+    "question": "Two trains running in opposite directions cross a man standing on the platform in 27 seconds and 17 seconds respectively and they cross each other in 23 seconds. The ratio of their speeds is:",
+    "ground_truth": "3:2"
+  },
+  {
+    "question": "A train overtakes two persons walking along a railway track. The first one walks at 4.5 km/hr, and the other at 5.4 km/hr. The train needs 8.4 and 8.5 seconds respectively to overtake them. What is the speed of the train if both the persons are walking in the same direction as the train?",
+    "ground_truth": "81 km/hr"
+  },
+  {
+    "question": "A runs 1.5 times as fast as B. If A gives B a start of 80 m, how far must the winning post be so that A and B might reach it at the same time?",
+    "ground_truth": "200 m"
+  },
+  {
+    "question": "Q is as much younger than R as he is older than T. If the sum of the ages of R and T is 50 years, what is definitely the difference between R and Q's age?",
+    "ground_truth": "Data inadequate"
+  },
+  {
+    "question": "The value of log2 16 is:",
+    "ground_truth": "4"
+  },
+  {
+    "question": "In a two-digit number, it is known that its unit’s digit exceeds its ten’s digit by 2 and that the product of the given number and the sum of its digits is equal to 144. The number is:",
+    "ground_truth": "24"
+  },
+  {
+    "question": "The square root of 64009 is:",
+    "ground_truth": "253"
+  },
+  {
+    "question": "What should come in place of both 'x' in the equation x/128 = 162/x?",
+    "ground_truth": "12"
+  },
+  {
+    "question": "A, B, and C can do a piece of work in 20, 30, and 60 days respectively. In how many days can A do the work if he is assisted by B and C on every third day?",
+    "ground_truth": "15 days"
+  },
+  {
+    "question": "The value of 489.1375 × 0.0483 × 1.956 is closest to:",
+    "ground_truth": "0.06"
+  },
+  {
+    "question": "Three numbers are in the ratio of 3:4:5, and their LCM is 2400. Their HCF is:",
+    "ground_truth": "40"
+  },
+  {
+    "question": "Which of the following fractions is the largest?",
+    "ground_truth": "7/8"
+  },
+  {
+    "question": "A sum of Rs. 725 is lent at the beginning of a year at a certain rate of interest. After 8 months, a sum of Rs. 362.50 more is lent, but at double the previous rate. At the end of the year, Rs. 33.50 is earned as interest from both loans. What was the original rate of interest?",
+    "ground_truth": "None of these"
+  },
+  {
+    "question": "An accurate clock shows 8 o'clock in the morning. Through how many degrees will the hour hand rotate when the clock shows 2 o'clock in the afternoon?",
+    "ground_truth": "180º"
+  },
+  {
+    "question": "From a group of 7 men and 6 women, five persons are to be selected to form a committee so that at least 3 men are on the committee. In how many ways can it be done?",
+    "ground_truth": "756"
+  },
+  {
+    "question": "A dishonest milkman professes to sell his milk at cost price but he mixes it with water and thereby gains 25%. The percentage of water in the mixture is:",
+    "ground_truth": "20%"
+  },
+  {
+    "question": "A vessel is filled with liquid, 3 parts of which are water and 5 parts syrup. How much of the mixture must be drawn off and replaced with water so that the mixture may be half water and half syrup?",
+    "ground_truth": "1/5"
+  },
+  {
+    "question": "The cost price of Rs. 100 stock at 4% discount, when brokerage is 1/4%, is:",
+    "ground_truth": "Rs. 96.25"
+  },
+  {
+    "question": "If 40% of a number is equal to two-third of another number, what is the ratio of the first number to the second number?",
+    "ground_truth": "05:03"
+  },
+  {
+    "question": "In a bag, there are coins of 25 p, 10 p, and 5 p in the ratio of 1 : 2 : 3. If there is Rs. 30 in all, how many 5 p coins are there?",
+    "ground_truth": "150"
+  },
+  {
+    "question": "A man takes loan from a bank at 12% p.a. simple interest. After 3 years, he paid Rs. 5400 as interest. What was the principal amount?",
+    "ground_truth": "Rs. 15,000"
+  },
+  {
+    "question": "A flagstaff 17.5 m high casts a shadow 40.25 m long. What is the height of a building that casts a shadow 28.75 m long under similar conditions?",
+    "ground_truth": "12.5 m"
+  },
+  {
+    "question": "The reflex angle between the hands of a clock at 10:25 is:",
+    "ground_truth": "197 ½º"
+  },
+  {
+    "question": "The diagonal of a rectangle is 41 cm, and its area is 20 cm². What is the perimeter of the rectangle?",
+    "ground_truth": "18 cm"
+  },
+  {
+    "question": "A, B, and C can complete a task in 24, 6, and 12 days respectively. How many days will they take to finish the task if working together?",
+    "ground_truth": "3 3/7 days"
+  },
+  {
+    "question": "A train overtakes two persons walking along a railway track. The first one walks at 4.5 km/hr, and the other one at 5.4 km/hr. The train needs 8.4 and 8.5 seconds respectively to overtake them. What is the speed of the train?",
+    "ground_truth": "81 km/hr"
+  },
+  {
+    "question": "A train of 240 meters long passes a pole in 24 seconds. How long will it take to pass a platform 650 meters long?",
+    "ground_truth": "89 sec"
+  },
+  {
+    "question": "How many seconds will a 500-meter-long train take to cross a man walking with a speed of 3 km/hr in the direction of the moving train if the speed of the train is 63 km/hr?",
+    "ground_truth": "30 sec"
+  },
+  {
+    "question": "In a 500 m race, the ratio of the speeds of two contestants A and B is 3 : 4. A has a start of 140 m. Then, A wins by:",
+    "ground_truth": "20 m"
+  },
+  {
+    "question": "A boatman goes 2 km against the current of the stream in 1 hour and goes 1 km along the current in 10 minutes. How long will it take to go 5 km in stationary water?",
+    "ground_truth": "1 hr 15 min"
+  },
+  {
+    "question": "Two goods trains each 500 m long are running in opposite directions on parallel tracks at 45 km/hr and 30 km/hr, respectively. The time taken by the slower train to pass the driver of the faster one is:",
+    "ground_truth": "24 sec"
+  },
+  {
+    "question": "A man sells two buffaloes for Rs. 7,820 each. On one he gains 15% and on the other, he loses 15%. His total gain or loss in the transaction is",
+    "ground_truth": "2.25% loss"
+  },
+  {
+    "question": "One ship goes along the stream direction 28 km and in opposite direction 13 km in 5 hrs for each direction. What is the velocity of the stream?",
+    "ground_truth": "1.5 kmph"
+  },
+  {
+    "question": "Which one of the words given below is different from others?",
+    "ground_truth": "Apricot"
+  },
+  {
+    "question": "Complete the series: 5, 20, 24, 6, 2, 8, ?",
+    "ground_truth": "12"
+  },
+  {
+    "question": "A can have a piece of work done in 8 days, B can work three times faster than A, C can work five times faster than A. How many days will they take to do the work together?",
+    "ground_truth": "8/9 days"
+  },
+  {
+    "question": "A sum of Rs. 427 is to be divided among A, B, and C in such a way that 3 times A's share, 4 times B's share, and 7 times C's share are all equal. The share of C is",
+    "ground_truth": "Rs. 84"
+  },
+  {
+    "question": "In a race of 200 m, A can beat B by 31 m and C by 18 m. In a race of 350 m, C will beat B by",
+    "ground_truth": "22.75 m"
+  },
+  {
+    "question": "A man took a loan from a bank at the rate of 12% p.a. simple interest. After 3 years, he had to pay Rs. 5400 as interest only for the period. The principal amount borrowed by him was",
+    "ground_truth": "Rs. 15,000"
+  },
+  {
+    "question": "A man walked diagonally across a square lot. Approximately, what was the percent saved by not walking along the edges?",
+    "ground_truth": "30%"
+  },
+  {
+    "question": "How much time will the leak take to empty the full cistern? (I. The cistern is normally filled in 9 hours. II. It takes one hour more than usual to fill the cistern because of the leak.)",
+    "ground_truth": "Both I and II are necessary"
+  },
+  {
+    "question": "A metallic sheet is of rectangular shape with dimensions 48 m x 36 m. From each of its corners, a square is cut off to make an open box. If the length of the square is 8 m, the volume of the box is:",
+    "ground_truth": "5120 m³"
+  },
+  {
+    "question": "The reflex angle between the hands of a clock at 10:25 is:",
+    "ground_truth": "197.5º"
+  },
+  {
+    "question": "The cost price of Rs. 100 stock at 4% discount, when brokerage is 1/4%, is:",
+    "ground_truth": "Rs. 96.50"
+  },
+  {
+    "question": "Three candidates contested an election and received 1136, 7636, and 11628 votes respectively. What percentage of the total votes did the winning candidate get?",
+    "ground_truth": "57%"
+  },
+  {
+    "question": "A man buys a watch for Rs. 1950 in cash and sells it for Rs. 2200 at a credit of 1 year. If the rate of interest is 10% per annum, the man:",
+    "ground_truth": "gains Rs. 50"
+  },
+  {
+    "question": "An error of 2% in excess is made while measuring the side of a square. The percentage of error in the calculated area is:",
+    "ground_truth": "4.04%"
+  },
+  {
+    "question": "In a shower, 5 cm of rain falls. The volume of water that falls on 1.5 hectares of ground is:",
+    "ground_truth": "750 cu. m"
+  },
+  {
+    "question": "The ratio between the length and breadth of a rectangular park is 3:2. If a man cycling along the boundary at 12 km/hr completes one round in 8 minutes, the area of the park is:",
+    "ground_truth": "153600 sq. m"
+  },
+  {
+    "question": "The slant height of a right circular cone is 10 m and its height is 8 m. Find the area of its curved surface:",
+    "ground_truth": "60 m²"
+  },
+  {
+    "question": "If 40% of a number is equal to two-third of another number, what is the ratio of the first number to the second number?",
+    "ground_truth": "05:03"
+  },
+  {
+    "question": "In a bag, there are coins of 25 p, 10 p, and 5 p in the ratio of 1 : 2 : 3. If there is Rs. 30 in all, how many 5 p coins are there?",
+    "ground_truth": "150"
+  },
+  {
+    "question": "A man takes loan from a bank at 12% p.a. simple interest. After 3 years, he paid Rs. 5400 as interest. What was the principal amount?",
+    "ground_truth": "Rs. 15,000"
+  },
+  {
+    "question": "A flagstaff 17.5 m high casts a shadow 40.25 m long. What is the height of a building that casts a shadow 28.75 m long under similar conditions?",
+    "ground_truth": "12.5 m"
+  },
+  {
+    "question": "The reflex angle between the hands of a clock at 10:25 is:",
+    "ground_truth": "197.5º"
+  },
+  {
+    "question": "The diagonal of a rectangle is 41 cm, and its area is 20 cm². What is the perimeter of the rectangle?",
+    "ground_truth": "18 cm"
+  },
+  {
+    "question": "A, B, and C can complete a task in 24, 6, and 12 days respectively. How many days will they take to finish the task if working together?",
+    "ground_truth": "3 3/7 days"
+  },
+  {
+    "question": "Two trains running in opposite directions cross a man standing on the platform in 27 seconds and 17 seconds respectively, and they cross each other in 23 seconds. The ratio of their speeds is:",
+    "ground_truth": "3:2"
+  },
+  {
+    "question": "A train overtakes two persons walking along a railway track. The first one walks at 4.5 km/hr, and the other one at 5.4 km/hr. The train needs 8.4 and 8.5 seconds respectively to overtake them. What is the speed of the train?",
+    "ground_truth": "81 km/hr"
+  },
+  {
+    "question": "A train of 240 meters long passes a pole in 24 seconds. How long will it take to pass a platform 650 meters long?",
+    "ground_truth": "89 sec"
+  },
+  {
+    "question": "How many seconds will a 500-meter-long train take to cross a man walking with a speed of 3 km/hr in the direction of the moving train if the speed of the train is 63 km/hr?",
+    "ground_truth": "30 sec"
+  },
+  {
+    "question": "In a 500 m race, the ratio of the speeds of two contestants A and B is 3 : 4. A has a start of 140 m. Then, A wins by:",
+    "ground_truth": "20 m"
+  },
+  {
+    "question": "A boatman goes 2 km against the current of the stream in 1 hour and goes 1 km along the current in 10 minutes. How long will it take to go 5 km in stationary water?",
+    "ground_truth": "1 hr 15 min"
+  },
+  {
+    "question": "Two goods trains each 500 m long are running in opposite directions on parallel tracks at 45 km/hr and 30 km/hr, respectively. The time taken by the slower train to pass the driver of the faster one is:",
+    "ground_truth": "24 sec"
+  },
+  {
+    "question": "A man sells two buffaloes for Rs. 7,820 each. On one he gains 15% and on the other, he loses 15%. His total gain or loss in the transaction is:",
+    "ground_truth": "2.25% loss"
+  },
+  {
+    "question": "A metallic sheet is of rectangular shape with dimensions 48 m x 36 m. From each of its corners, a square is cut off to make an open box. If the length of the square is 8 m, the volume of the box is:",
+    "ground_truth": "5120 m³"
+  },
+  {
+    "question": "The cost price of Rs. 100 stock at 4% discount, when brokerage is 1/4%, is:",
+    "ground_truth": "Rs. 96.50"
+  },
+  {
+    "question": "Three candidates contested an election and received 1136, 7636, and 11628 votes respectively. What percentage of the total votes did the winning candidate get?",
+    "ground_truth": "57%"
+  },
+  {
+    "question": "A man buys a watch for Rs. 1950 in cash and sells it for Rs. 2200 at a credit of 1 year. If the rate of interest is 10% per annum, the man:",
+    "ground_truth": "gains Rs. 50"
+  },
+  {
+    "question": "An error of 2% in excess is made while measuring the side of a square. The percentage of error in the calculated area is:",
+    "ground_truth": "4.04%"
+  },
+  {
+    "question": "In a shower, 5 cm of rain falls. The volume of water that falls on 1.5 hectares of ground is:",
+    "ground_truth": "750 cu. m"
+  },
+  {
+    "question": "The ratio between the length and breadth of a rectangular park is 3:2. If a man cycling along the boundary at 12 km/hr completes one round in 8 minutes, the area of the park is:",
+    "ground_truth": "153600 sq. m"
+  },
+  {
+    "question": "The slant height of a right circular cone is 10 m and its height is 8 m. Find the area of its curved surface:",
+    "ground_truth": "60 m²"
+  },
+  {
+    "question": "A man wants to sell his scooter. There are two offers, one at Rs. 12,000 cash and the other a credit of Rs. 12,880 to be paid after 8 months, money being at 18% per annum. Which is the better offer?",
+    "ground_truth": "Rs. 12,000 in cash"
+  },
+  {
+    "question": "A man standing at a point P is watching the top of a tower, which makes an angle of elevation of 30º with the man's eye. The man walks some distance towards the tower to watch its top and the angle of the elevation becomes 60º. What is the distance between the base of the tower and the point P?",
+    "ground_truth": "Data inadequate"
+  },
+  {
+    "question": "In how many different ways can the letters of the word 'DETAIL' be arranged in such a way that the vowels occupy only the odd positions?",
+    "ground_truth": "36"
+  },
+  {
+    "question": "Two dice are tossed. The probability that the total score is a prime number is:",
+    "ground_truth": "5/12"
+  },
+  {
+    "question": "An observer 1.6 m tall is 203 m away from a tower. The angle of elevation from his eye to the top of the tower is 30º. The height of the tower is:",
+    "ground_truth": "21.6 m"
+  },
+  {
+    "question": "The cost price of a Rs. 100 stock at 4% discount, when brokerage is 1/4%, is:",
+    "ground_truth": "Rs. 96.25"
+  },
+  {
+    "question": "If 40% of a number is equal to two-thirds of another number, what is the ratio of the first number to the second number?",
+    "ground_truth": "5:3"
+  },
+  {
+    "question": "In a bag, there are coins of 25 p, 10 p, and 5 p in the ratio of 1:2:3. If there is Rs. 30 in all, how many 5 p coins are there?",
+    "ground_truth": "150"
+  },
+  {
+    "question": "A fires 5 shots to B's 3, but A kills only once in 3 shots while B kills once in 2 shots. When B has missed 27 times, A has killed:",
+    "ground_truth": "30 birds"
+  },
+  {
+    "question": "A train covers a certain distance at a speed of 300 km/hr, and the same distance at 200 km/hr. Find the average speed of the train:",
+    "ground_truth": "240 km/hr"
+  },
+  {
+    "question": "Two students appeared at an examination. One of them secured 9 marks more than the other, and his marks were 56% of the sum of their marks. What are the marks obtained by them?",
+    "ground_truth": "42, 33"
+  },
+  {
+    "question": "Two trains are running in opposite directions at 60 km/hr and 90 km/hr. If the length of each train is 500 m, how long will it take for the trains to cross each other?",
+    "ground_truth": "20 sec"
+  },
+  {
+    "question": "A certain amount earns simple interest of Rs. 1200 after 10 years. Had the interest been 2% more, how much more interest would it have earned?",
+    "ground_truth": "Rs. 120"
+  },
+  {
+    "question": "A man took a loan from a bank at the rate of 8% p.a. simple interest. After 4 years he had to pay Rs. 6200 as interest only for the period. The principal amount borrowed by him was:",
+    "ground_truth": "Rs. 18230"
+  },
+  {
+    "question": "A and B can do a piece of work in 45 days and 40 days, respectively. They began to work together, but A leaves after some days and B completes the remaining work in 23 days. After how many days did A leave?",
+    "ground_truth": "9"
+  },
+  {
+    "question": "The sum of ages of 5 children born at intervals of 3 years each is 50 years. What is the age of the youngest child?",
+    "ground_truth": "4 years"
+  },
+  {
+    "question": "A father said to his son, \"I was as old as you are at the present at the time of your birth\". If the father's age is 38 years now, the son's age five years back was:",
+    "ground_truth": "14 years"
+  },
+  {
+    "question": "A sum of Rs. 1360 has been divided among A, B, and C such that A gets 1/2 of what B gets, and B gets 1/3 of what C gets. B's share is:",
+    "ground_truth": "Rs. 240"
+  },
+  {
+    "question": "A man can swim downstream at 6 km/hr and upstream at 2 km/hr. His speed in still water is:",
+    "ground_truth": "4 km/hr"
+  },
+  {
+    "question": "Robert is traveling on his cycle and has calculated to reach point A at 2 P.M. if he travels at 10 kmph, he will reach there at 12 noon if he travels at 15 kmph. At what speed must he travel to reach A at 1 P.M.?",
+    "ground_truth": "12 kmph"
+  },
+  {
+    "question": "A man rows to a place 48 km distant and comes back in 14 hours. He finds that he can row 4 km with the stream in the same time as 3 km against the stream. The rate of the stream is:",
+    "ground_truth": "1 km/hr"
+  },
+  {
+    "question": "In what ratio must a grocer mix two varieties of pulses costing Rs. 15 and Rs. 20 per kg respectively so as to get a mixture worth Rs. 16.50 per kg?",
+    "ground_truth": "7:3"
+  },
+  {
+    "question": "A, B, and C can do a piece of work in 20, 30, and 60 days, respectively. In how many days can A do the work if he is assisted by B and C on every third day?",
+    "ground_truth": "15 days"
+  },
+  {
+    "question": "Two trains are running at 40 km/hr and 20 km/hr respectively in the same direction. The fast train completely passes a man sitting in the slower train in 5 seconds. What is the length of the fast train?",
+    "ground_truth": "27 m"
+  },
+  {
+    "question": "A train moves past a telegraph post and a bridge 264 m long in 8 seconds and 20 seconds respectively. What is the speed of the train?",
+    "ground_truth": "79.2 km/hr"
+  },
+  {
+    "question": "How many seconds will a 500-meter long train take to cross a man walking with a speed of 3 km/hr in the direction of the moving train if the speed of the train is 63 km/hr?",
+    "ground_truth": "30"
+  },
+  {
+    "question": "The salaries of A, B, and C are in the ratio 2 : 3 : 5. If increments of 15%, 10%, and 20% are allowed respectively in their salaries, what will be the new ratio of their salaries?",
+    "ground_truth": "23:33:60"
+  },
+  {
+    "question": "The sum of ages of 5 children born at intervals of 3 years each is 50 years. What is the age of the youngest child?",
+    "ground_truth": "4 years"
+  },
+  {
+    "question": "A sum of Rs. 1360 has been divided among A, B, and C such that A gets 1/2 of what B gets, and B gets 1/3 of what C gets. B's share is:",
+    "ground_truth": "Rs. 240"
+  },
+  {
+    "question": "An error of 2% in excess is made while measuring the side of a square. The percentage of error in the calculated area is:",
+    "ground_truth": "4.04%"
+  },
+  {
+    "question": "In a shower, 5 cm of rain falls. The volume of water that falls on 1.5 hectares of ground is:",
+    "ground_truth": "750 cu. m"
+  },
+  {
+    "question": "The reflex angle between the hands of a clock at 10:25 is:",
+    "ground_truth": "197.5º"
+  },
+  {
+    "question": "Two goods trains each 500 m long are running in opposite directions on parallel tracks at 45 km/hr and 30 km/hr respectively. The time taken by the slower train to pass the driver of the faster one is:",
+    "ground_truth": "24 sec"
+  },
+  {
+    "question": "A metallic sheet is of rectangular shape with dimensions 48 m x 36 m. From each of its corners, a square is cut off to make an open box. If the length of the square is 8 m, the volume of the box is:",
+    "ground_truth": "5120 m³"
+  },
+  {
+    "question": "A man sells two buffaloes for Rs. 7,820 each. On one he gains 15% and on the other, he loses 15%. His total gain or loss in the transaction is:",
+    "ground_truth": "2.25% loss"
+  },
+  {
+    "question": "A train overtakes two persons walking along a railway track. The first one walks at 4.5 km/hr, and the other at 5.4 km/hr. The train needs 8.4 and 8.5 seconds respectively to overtake them. What is the speed of the train?",
+    "ground_truth": "81 km/hr"
+  },
+  {
+    "question": "A boatman goes 2 km against the current of the stream in 1 hour and goes 1 km along the current in 10 minutes. How long will it take to go 5 km in stationary water?",
+    "ground_truth": "1 hr 15 min"
+  },
+  {
+    "question": "What is the volume of a 32-meter high cylindrical tank?",
+    "ground_truth": "4928 m³"
+  },
+  {
+    "question": "A, B, and C subscribe Rs. 50,000 for a business. A subscribes Rs. 4000 more than B and B Rs. 5000 more than C. Out of a total profit of Rs. 35,000, A receives:",
+    "ground_truth": "Rs. 14,700"
+  },
+  {
+    "question": "The present worth of Rs. 2310 due 2 years hence, the rate of interest being 15% per annum, is:",
+    "ground_truth": "Rs. 1680"
+  },
+  {
+    "question": "The average age of husband, wife, and their child 3 years ago was 27 years, and that of the wife and the child 5 years ago was 20 years. The present age of the husband is:",
+    "ground_truth": "40 years"
+  },
+  {
+    "question": "The price of 2 sarees and 4 shirts is Rs. 1600. With the same money, one can buy 1 saree and 6 shirts. If one wants to buy 12 shirts, how much shall he have to pay?",
+    "ground_truth": "Rs. 2400"
+  },
+  {
+    "question": "A sum of Rs. 725 is lent in the beginning of a year at a certain rate of interest. After 8 months, a sum of Rs. 362.50 more is lent but at the rate twice the former. At the end of the year, Rs. 33.50 is earned as interest from both loans. What was the original rate of interest?",
+    "ground_truth": "5%"
+  },
+  {
+    "question": "The ratio between the length and breadth of a rectangular park is 3:2. If a man cycling along the boundary of the park at 12 km/hr completes one round in 8 minutes, the area of the park (in sq. m) is:",
+    "ground_truth": "153600"
+  },
+  {
+    "question": "The slant height of a right circular cone is 10 m and its height is 8 m. Find the area of its curved surface:",
+    "ground_truth": "60 m²"
+  },
+  {
+    "question": "A man wants to sell his scooter. There are two offers, one at Rs. 12,000 cash and the other a credit of Rs. 12,880 to be paid after 8 months, money being at 18% per annum. Which is the better offer?",
+    "ground_truth": "Rs. 12,000 in cash"
+  },
+  {
+    "question": "If log10 2 = 0.3010, then log2 10 is equal to:",
+    "ground_truth": "0.699"
+  },
+  {
+    "question": "The product of two numbers is 120, and the sum of their squares is 289. The sum of the numbers is:",
+    "ground_truth": "23"
+  },
+  {
+    "question": "The banker's discount of a certain sum of money is Rs. 72 and the true discount on the same sum for the same time is Rs. 60. The sum due is:",
+    "ground_truth": "Rs. 360"
+  }
+]

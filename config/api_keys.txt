@@ -1,0 +1,27 @@
+# API Keys Configuration for RAG System
+# 
+# You need to create a .env file in the root directory with the following variables:
+#
+# GEMINI_API_KEY=your_gemini_api_key_here
+# PINECONE_API_KEY=your_pinecone_api_key_here
+# PINECONE_ENV=us-east-1
+#
+# To get these API keys:
+#
+# 1. Google Gemini API Key:
+#    - Go to https://makersuite.google.com/app/apikey
+#    - Create a new API key
+#    - Copy the key and paste it as GEMINI_API_KEY
+#
+# 2. Pinecone API Key:
+#    - Go to https://app.pinecone.io/
+#    - Sign up or log in
+#    - Go to API Keys section
+#    - Create a new API key
+#    - Copy the key and paste it as PINECONE_API_KEY
+#
+# 3. Pinecone Environment:
+#    - Use the environment shown in your Pinecone dashboard
+#    - Common values: us-east-1, us-west1-gcp, eu-west1-gcp
+#
+# After creating the .env file, restart your backend server.

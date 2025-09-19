@@ -1,0 +1,5 @@
+{
+    "python.analysis.extraPaths": [
+        "./my_rag_project/dags/scripts"
+    ]
+}
